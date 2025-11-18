@@ -1,0 +1,30 @@
+<!DOCTYPE html> 
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hotel Reservas</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR GLOBAL -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="/registro" class="nav-logo">🏨 <strong>RoomMaster</strong></a>
+
+            <ul class="nav-menu">
+                <li><a href="/registro">Registrar Cliente</a></li>
+                <li><a href="/reserva">Reserva</a></li>
+                <li><a href="/admin/reservas">Admin</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section class="content">
+        <%- body %>
+    </section>
+
+</body>
+</html>

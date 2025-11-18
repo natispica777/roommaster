@@ -1,0 +1,42 @@
+
+
+<h1>🗂️ Panel de Reservas</h1>
+
+<table class="tabla-reservas">
+  <thead>
+    <tr>
+      <th>ID</th>
+      <th>Cliente</th>
+      <th>Correo</th>
+      <th>Tipo de habitación</th>
+      <th>Entrada</th>
+      <th>Salida</th>
+      <th>Personas</th>
+      <th>Acciones</th>
+    </tr>
+  </thead>
+  <tbody>
+    <% reservas.forEach(reserva => { %>
+      <tr>
+        <td><%= reserva.id %></td>
+        <td><%= reserva.cliente %></td>
+        <td><%= reserva.correo %></td>
+        <td><%= reserva.tipo_habitacion %></td>
+        <td><%= reserva.entrada %></td>
+        <td><%= reserva.salida %></td>
+        <td><%= reserva.personas %></td>
+        <td>
+          <form action="/admin/eliminar/<%= reserva.id %>" 
+                method="POST" 
+                onsubmit="return confirm('¿Seguro que deseas cancelar esta reserva?');">
+            <button type="submit" class="btn-eliminar">❌ Cancelar</button>
+          </form>
+        </td>
+      </tr>
+    <% }) %>
+  </tbody>
+</table>
+
+<div class="acciones-tabla">
+  <a href="/reserva" class="btn-nueva">➕ Nueva reserva</a>
+</div>

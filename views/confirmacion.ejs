@@ -1,0 +1,19 @@
+<div class="page-container">
+
+    <div class="form-box center-screen">
+        <h1 class="title">Reserva Confirmada <span style="color:#3cb371;">✔</span></h1>
+        <p class="subtitle">Los detalles de tu reserva son los siguientes:</p>
+
+        <div class="info-box">
+            <p><strong>Cliente:</strong> <%= reserva.nombre %></p>
+            <p><strong>Correo:</strong> <%= reserva.correo %></p>
+            <p><strong>Tipo de habitación:</strong> <%= reserva.tipo_habitacion %></p>
+            <p><strong>Fecha de entrada:</strong> <%= reserva.fecha_entrada.toISOString().split('T')[0] %></p>
+            <p><strong>Fecha de salida:</strong> <%= reserva.fecha_salida.toISOString().split('T')[0] %></p>
+            <p><strong>Personas:</strong> <%= reserva.personas %></p>
+        </div>
+
+        <a href="/reserva" class="btn-primary">Hacer otra reserva</a>
+    </div>
+
+</div>

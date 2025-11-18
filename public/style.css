@@ -1,0 +1,379 @@
+/* =======================================================
+   NAVBAR GLOBAL
+======================================================= */
+
+.navbar {
+    width: 100%;
+    background: #004aad;
+    padding: 15px 0;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.nav-container {
+    width: 90%;
+    max-width: 1100px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.nav-logo {
+    font-size: 1.4rem;
+    font-weight: bold;
+    color: white;
+    text-decoration: none;
+}
+
+.nav-menu {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-menu li a {
+    color: white;
+    text-decoration: none;
+    font-size: 1rem;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.nav-menu li a:hover {
+    color: #ffd700;
+    transform: scale(1.05);
+}
+
+/* Espacio para evitar que el contenido se pegue al navbar */
+body {
+    padding-top: 10px;
+}
+
+/* =======================================================
+   ESTILO GENERAL
+======================================================= */
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(135deg, #e3eeff, #ffffff);
+    color: #333;
+}
+
+/* Contenedor general centrado */
+.page-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 90vh;
+    padding-top: 30px;
+}
+
+/* =======================================================
+   TARJETAS (LOGIN, REGISTRO, CONFIRMACIÓN)
+======================================================= */
+
+.form-box {
+    background: #ffffff;
+    padding: 35px;
+    border-radius: 14px;
+    width: 380px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.15);
+    text-align: center;
+    animation: fadeIn 0.5s ease-in-out;
+}
+
+.title {
+    font-size: 26px;
+    font-weight: 700;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    color: #666;
+    font-size: 15px;
+    margin-bottom: 20px;
+}
+
+/* Icono de éxito */
+.icon-success {
+    font-size: 55px;
+    color: #3cb371;
+    margin: 20px 0;
+}
+
+/* Botón azul principal */
+.btn-primary {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    background: #1a73e8;
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.btn-primary:hover {
+    background: #125fbd;
+}
+
+/* Caja informativa de confirmación */
+.info-box {
+    text-align: left;
+    background: #f9fbff;
+    padding: 20px;
+    border-radius: 10px;
+    border: 1px solid #dbe4ff;
+    margin-bottom: 25px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+/* Animación */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* =======================================================
+   FORMULARIOS
+======================================================= */
+
+.form-container {
+    width: 90%;
+    max-width: 500px;
+    margin: 50px auto;
+    background: #ffffff;
+    padding: 35px;
+    border-radius: 18px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+    border-top: 6px solid #007BFF;
+}
+
+.form-container h1 {
+    color: #007BFF;
+    margin-bottom: 10px;
+}
+
+.form-container p {
+    color: #555;
+    font-size: 15px;
+    margin-bottom: 25px;
+}
+
+label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: 600;
+    color: #333;
+}
+
+input, select {
+    width: 100%;
+    padding: 10px;
+    background-color: #f9fbff;
+    border: 1px solid #bcd0f7;
+    border-radius: 8px;
+    font-size: 15px;
+    transition: border-color 0.3s;
+}
+
+input:focus, select:focus {
+    border-color: #007BFF;
+    outline: none;
+}
+
+/* Botón guardar */
+.btn-guardar {
+    background-color: #28a745;
+    color: white;
+    padding: 10px 18px;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 15px;
+}
+
+.btn-guardar:hover {
+    background-color: #218838;
+}
+
+/* =======================================================
+   TABLAS
+======================================================= */
+
+.table-container {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #fff;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+th, td {
+    padding: 12px 15px;
+    text-align: center;
+}
+
+th {
+    background-color: #007BFF;
+    color: white;
+    text-transform: uppercase;
+}
+
+tr:nth-child(even) {
+    background-color: #f2f6fc;
+}
+
+tr:hover {
+    background-color: #eaf2ff;
+    transition: 0.3s;
+}
+
+/* =======================================================
+   BOTONES SECUNDARIOS
+======================================================= */
+
+.btn-eliminar {
+    background-color: #e74c3c;
+    color: white;
+}
+
+.btn-eliminar:hover {
+    background-color: #c0392b;
+}
+
+.btn-nueva {
+    background-color: #28a745;
+    color: white;
+    padding: 8px 14px;
+    border-radius: 6px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.btn-nueva:hover {
+    background-color: #218838;
+}
+
+.btn-volver {
+    background-color: #6c757d;
+    color: white;
+    padding: 8px 16px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.btn-volver:hover {
+    background-color: #5a6268;
+}
+
+/* =======================================================
+   PANEL RESERVAS
+======================================================= */
+
+.panel-container {
+    max-width: 95%;
+    margin: 40px auto;
+    background: white;
+    padding: 20px 40px;
+    border-radius: 16px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.1);
+}
+
+/* ===== Centrado de títulos y subtítulos en formularios, login y confirmación ===== */
+
+.form-container h1,
+.form-container p,
+.form-box .title,
+.form-box .subtitle {
+    text-align: center !important;
+}
+
+/* Asegura que el contenedor de los títulos esté realmente centrado */
+.form-container,
+.form-box {
+    text-align: center;
+}
+
+/* ===== Centrar todos los títulos y textos principales ===== */
+
+h1,
+h2,
+h3,
+.title,
+.subtitle {
+    text-align: center !important;
+    width: 100%;
+    display: block;
+}
+
+/* Asegurar que los contenedores no alineen a la izquierda */
+.form-container,
+.form-box,
+.container {
+    text-align: center !important;
+}
+/* Solo los datos dentro de info-box deben ser a la izquierda */
+.info-box {
+    text-align: left !important;
+}
+
+/* Pero los títulos encima deben ser centrados siempre */
+.form-box h1,
+.form-box p.subtitle {
+    text-align: center !important;
+}
+/* Centrar subtítulos debajo del título principal en formularios */
+.form-container p,
+.form-box p {
+    text-align: center !important;
+}
+/* ===== Forzar centrado de títulos y subtítulos visibles en formularios ===== */
+
+/* Títulos principales */
+.content > h1,
+.form-container > h1,
+.form-box > .title,
+h1.title {
+  text-align: center !important;
+  display: block;
+}
+
+/* Subtítulos / párrafos descriptivos directamente bajo el título (casos comunes) */
+.content > p,
+.content > .subtitle,
+.form-container > p,
+.form-container > .subtitle,
+.form-box > p,
+.form-box > .subtitle {
+  text-align: center !important;
+  margin-left: auto !important;
+  margin-right: auto !important;
+}
+
+/* Asegurar que los formularios y cajas no fuerzen alineado a la izquierda */
+.form-container,
+.form-box,
+.content {
+  text-align: center !important;
+}
+
+/* Preservar texto a la izquierda sólo dentro de info-box (detalles) */
+.info-box {
+  text-align: left !important;
+}
